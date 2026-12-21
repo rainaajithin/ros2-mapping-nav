@@ -1,4 +1,4 @@
-Task 1: depth-camera mapping + planning
+**Task 1: depth-camera mapping + planning**
 
 ROS 2 **Jazzy** + Gazebo **Harmonic**.
 
