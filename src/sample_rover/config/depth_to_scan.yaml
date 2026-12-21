@@ -1,0 +1,11 @@
+depthimage_to_laserscan:
+  ros__parameters:
+    use_sim_time: true
+    # Depth camera intrinsics are read from camera_info.
+    scan_height: 10          # Rows around the center used to build the scan
+    range_min: 0.20          # Ignore closer returns (m)
+    range_max: 4.0           # Max range (m)
+    # Must be a normal robot frame (X forward, Y left), NOT the optical frame.
+    # LaserScan angle 0 is +X; optical frame has +X to the right, which makes
+    # the scan appear sideways. camera_link is the correct choice here.
+    output_frame: "camera_link"

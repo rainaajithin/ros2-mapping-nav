@@ -1,0 +1,10 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+*.swp
+.DS_Store
+.vscode/
+maps/*.pgm
+maps/*.yaml
